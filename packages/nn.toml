@@ -1,6 +1,6 @@
 [package]
 name = "nn"
 version = "0.1.0"
-repository = "https://github.com/shanbase/GoldMelt.git"
+repository = "https://github.com/shanbase/forge-registry.git"
 subdir = "packages/nn"
 description = "Dense neural-network layers on flat f64 arrays"

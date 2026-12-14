@@ -1,6 +1,6 @@
 [package]
 name = "window"
 version = "0.1.0"
-repository = "https://github.com/shanbase/GoldMelt.git"
+repository = "https://github.com/shanbase/forge-registry.git"
 subdir = "packages/window"
 description = "Native windows, canvas drawing, and widgets"

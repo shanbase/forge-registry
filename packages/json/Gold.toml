@@ -1,0 +1,91 @@
+[package]
+name = "json"
+version = "0.3.0"
+
+[native]
+language = "rust"
+source = "src/lib.rs"
+
+[[native.function]]
+name = "valid"
+params = ["str"]
+returns = "bool"
+names = ["json"]
+
+[[native.function]]
+name = "pretty"
+params = ["str"]
+returns = "str"
+names = ["json"]
+
+[[native.function]]
+name = "compact"
+params = ["str"]
+returns = "str"
+names = ["json"]
+
+[[native.function]]
+name = "kind"
+params = ["str", "str"]
+returns = "str"
+names = ["json"]
+
+[[native.function]]
+name = "length"
+params = ["str", "str"]
+returns = "i64"
+names = ["json"]
+
+[[native.function]]
+name = "get_str"
+params = ["str", "str"]
+returns = "str"
+names = ["json"]
+
+[[native.function]]
+name = "get_i64"
+params = ["str", "str"]
+returns = "i64"
+names = ["json"]
+
+[[native.function]]
+name = "get_f64"
+params = ["str", "str"]
+returns = "f64"
+names = ["json"]
+
+[[native.function]]
+name = "get_bool"
+params = ["str", "str"]
+returns = "bool"
+names = ["json"]
+
+[[native.function]]
+name = "keys_at"
+params = ["str", "str"]
+returns = "[str]"
+names = ["json"]
+
+[[native.function]]
+name = "escape"
+params = ["str"]
+returns = "str"
+names = ["json"]
+
+[[native.function]]
+name = "quote"
+params = ["str"]
+returns = "str"
+names = ["json"]
+
+[[native.function]]
+name = "array_text"
+params = ["[str]"]
+returns = "str"
+names = ["json"]
+
+[[native.function]]
+name = "object_text"
+params = ["[str]", "[str]"]
+returns = "str"
+names = ["json"]
