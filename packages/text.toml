@@ -1,6 +1,6 @@
 [package]
 name = "text"
-version = "0.1.0"
+version = "0.2.0"
 repository = "https://github.com/shanbase/forge-registry.git"
 subdir = "packages/text"
 description = "String helpers, tokenizer, and Markov text generation"

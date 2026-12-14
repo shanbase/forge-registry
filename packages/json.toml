@@ -1,6 +1,6 @@
 [package]
 name = "json"
-version = "0.3.0"
+version = "0.4.0"
 repository = "https://github.com/shanbase/forge-registry.git"
 subdir = "packages/json"
 description = "General-purpose JSON parse, query, build, and serialize"
