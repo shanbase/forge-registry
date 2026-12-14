@@ -1,0 +1,6 @@
+[package]
+name = "time"
+version = "0.1.0"
+repository = "https://github.com/shanbase/GoldMelt.git"
+subdir = "packages/time"
+description = "Monotonic clock for measuring durations"

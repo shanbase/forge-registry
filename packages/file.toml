@@ -1,0 +1,6 @@
+[package]
+name = "file"
+version = "0.1.0"
+repository = "https://github.com/shanbase/GoldMelt.git"
+subdir = "packages/file"
+description = "Line-oriented file reading and writing"

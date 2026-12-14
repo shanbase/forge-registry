@@ -1,0 +1,6 @@
+[package]
+name = "math"
+version = "0.1.0"
+repository = "https://github.com/shanbase/GoldMelt.git"
+subdir = "packages/math"
+description = "Math, statistics, vectors, tensors, RNG, and array helpers"
