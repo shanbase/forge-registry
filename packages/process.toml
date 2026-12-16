@@ -1,0 +1,6 @@
+[package]
+name = "process"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/process"
+description = "Run external programs: capture stdout, exit status, PATH lookup"
