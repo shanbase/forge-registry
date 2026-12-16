@@ -1,0 +1,6 @@
+[package]
+name = "calendar"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/calendar"
+description = "Gregorian calendar arithmetic: convert between dates and day counts"

@@ -1,0 +1,6 @@
+[package]
+name = "args"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/args"
+description = "Flag parsing helpers over a collected argv list"

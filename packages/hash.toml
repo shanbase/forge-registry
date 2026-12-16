@@ -1,0 +1,6 @@
+[package]
+name = "hash"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/hash"
+description = "FNV-1a, djb2, and CRC-32 hashes for byte strings"

@@ -1,0 +1,6 @@
+[package]
+name = "fmt"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/fmt"
+description = "String padding, thousands separators, and human-readable byte sizes"

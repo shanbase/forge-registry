@@ -1,0 +1,6 @@
+[package]
+name = "httpserver"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/httpserver"
+description = "Minimal HTTP/1.1 server on 127.0.0.1: listen, accept, respond, close"

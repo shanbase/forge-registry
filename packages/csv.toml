@@ -1,0 +1,6 @@
+[package]
+name = "csv"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/csv"
+description = "Parse and join single-line CSV records"

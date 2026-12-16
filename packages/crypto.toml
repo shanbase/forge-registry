@@ -1,0 +1,6 @@
+[package]
+name = "crypto"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/crypto"
+description = "SHA-256 hashing of text and files as lowercase hex"

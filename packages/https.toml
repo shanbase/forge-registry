@@ -1,0 +1,6 @@
+[package]
+name = "https"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/https"
+description = "HTTP(S) client over WinHTTP (Windows): GET/POST text and status codes"

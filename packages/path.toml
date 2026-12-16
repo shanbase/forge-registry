@@ -1,0 +1,6 @@
+[package]
+name = "path"
+version = "0.1.0"
+repository = "https://github.com/shanbase/forge-registry.git"
+subdir = "packages/path"
+description = "Split and join file paths: dirname, basename, extension, stem"
